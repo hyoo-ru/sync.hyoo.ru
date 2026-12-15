@@ -107,6 +107,8 @@
     "$mol_charset_encode",
     "$mol_charset_buffer",
     "$mol_file_transaction",
+    "$node_modules_mol",
+    "$node_modules",
     "$hyoo_crowd_peer",
     "$hyoo_crowd",
     "$mol_int62",

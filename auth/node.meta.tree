@@ -86,5 +86,7 @@
 	pack intern git \https://github.com/hyoo-ru/intern.hyoo.ru.git
 \/mol
 	pack icon git \https://github.com/nin-jin/mol_icon.git
+\/mol/file
+	include \mol/file/test
 \/hyoo/sync/auth
 	include \/mol/offline/install

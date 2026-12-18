@@ -3744,6 +3744,9 @@ var $;
         write(options) {
             throw new Error('Not implemented');
         }
+        stat() {
+            throw new Error('Not implemented');
+        }
         read() {
             throw new Error('Not implemented');
         }
@@ -3800,7 +3803,10 @@ var $;
             return $node.fs.writeSync(this.descr(), buffer, offset, length, position);
         }
         truncate(size) {
-            $node.fs.ftruncateSync(this.descr());
+            $node.fs.ftruncateSync(this.descr(), size);
+        }
+        stat() {
+            return $mol_file_node_stat_convert($node.fs.fstatSync(this.descr()));
         }
         read() {
             return $mol_file_node_buffer_normalize($node.fs.readFileSync(this.descr()));
@@ -4296,7 +4302,7 @@ var $;
 "use strict";
 var $;
 (function ($) {
-    function stat_convert(stat) {
+    function $mol_file_node_stat_convert(stat) {
         if (!stat)
             return null;
         let type;
@@ -4317,6 +4323,7 @@ var $;
             created: stat.birthtimeMs || stat.ctimeMs,
         };
     }
+    $.$mol_file_node_stat_convert = $mol_file_node_stat_convert;
     function $mol_file_node_buffer_normalize(buf) {
         return new Uint8Array(buf.buffer, buf.byteOffset, buf.byteLength);
     }
@@ -4397,7 +4404,7 @@ var $;
         }
         info(path) {
             try {
-                return stat_convert($node.fs.statSync(path));
+                return $mol_file_node_stat_convert($node.fs.statSync(path));
             }
             catch (error) {
                 if (this.$.$mol_fail_catch(error)) {

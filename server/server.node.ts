@@ -49,7 +49,7 @@ namespace $ {
 						'Location': '/watch/',
 						'Access-Control-Allow-Origin': '*',
 					} )
-					res.end( '$hyoo_sync_server ' + $hyoo_sync_revision )
+					res.end( '$hyoo_sync_server' )
 					return
 				}
 				

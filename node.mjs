@@ -7869,7 +7869,7 @@ var $;
                             'Location': '/watch/',
                             'Access-Control-Allow-Origin': '*',
                         });
-                        res.end('$hyoo_sync_server ' + $hyoo_sync_revision);
+                        res.end('$hyoo_sync_server');
                         return;
                     }
                     if (/^(?:watch|auth)\/(?:(?:\w+\.)+\w+)?/.test(query_str)) {

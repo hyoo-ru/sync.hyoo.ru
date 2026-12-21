@@ -1,6 +1,6 @@
 {
   "name": "hyoo_sync",
-  "version": "0.0.1",
+  "version": "0.0.20261221164503",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,15 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "scripts": {
+    "start": "node node.js"
+  },
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*",
+    "ws": "*",
+    "pg": "*"
+  },
   "keywords": [
     "$hyoo_sync_server",
     "$hyoo_sync",
@@ -184,14 +193,5 @@
     "$hyoo_crowd_dom",
     "$mol_dom_serialize",
     "$mol_dom_parse"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*",
-    "ws": "*",
-    "pg": "*"
-  },
-  "scripts": {
-    "start": "node node.js"
-  }
+  ]
 }

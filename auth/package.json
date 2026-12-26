@@ -1,6 +1,6 @@
 {
   "name": "hyoo_sync_auth",
-  "version": "0.0.20261225143842",
+  "version": "0.0.20261226140211",
   "exports": {
     "node": {
       "import": "./node.mjs",

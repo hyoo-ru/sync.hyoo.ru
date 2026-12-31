@@ -1,6 +1,6 @@
 {
   "name": "hyoo_sync_watch",
-  "version": "0.0.20261230145738",
+  "version": "0.0.20261231151111",
   "exports": {
     "node": {
       "import": "./node.mjs",
